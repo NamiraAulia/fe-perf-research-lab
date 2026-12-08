@@ -1,0 +1,127 @@
+{
+  "timestamp": "2026-12-08T03:27:09.267Z",
+  "baseUrl": "http://localhost:3099",
+  "runsPerMode": 3,
+  "labs": {
+    "01": {
+      "broken": {
+        "httpRequests": 80,
+        "networkTimeMs": 409480,
+        "scriptMs": 549.75,
+        "taskMs": 1225.51,
+        "cls": 0.02
+      },
+      "optimized": {
+        "httpRequests": 41,
+        "networkTimeMs": 98396,
+        "scriptMs": 249.52,
+        "taskMs": 525.09,
+        "cls": 0.01
+      }
+    },
+    "02": {
+      "broken": {
+        "rowCommits": 7125,
+        "scriptMs": 328.78,
+        "taskMs": 687.83,
+        "cls": 0
+      },
+      "optimized": {
+        "rowCommits": 1800,
+        "scriptMs": 29.25,
+        "taskMs": 139.88,
+        "cls": 0
+      }
+    },
+    "03": {
+      "broken": {
+        "jsTransferKb": 402.9,
+        "scriptMs": 31.14,
+        "taskMs": 73.95,
+        "cls": 0
+      },
+      "optimized": {
+        "jsTransferKb": 102,
+        "scriptMs": 23.29,
+        "taskMs": 55.96,
+        "cls": 0
+      }
+    },
+    "04": {
+      "broken": {
+        "formRootRenders": 23,
+        "supplierNameRenders": 23,
+        "scriptMs": 884.58,
+        "taskMs": 1666.22,
+        "cls": 0
+      },
+      "optimized": {
+        "formRootRenders": 4,
+        "supplierNameRenders": 2,
+        "scriptMs": 30.46,
+        "taskMs": 314.08,
+        "cls": 0
+      }
+    },
+    "05": {
+      "broken": {
+        "headerRootRenders": 32,
+        "scriptMs": 69.45,
+        "taskMs": 144.9,
+        "cls": 0.12
+      },
+      "optimized": {
+        "headerRootRenders": 1,
+        "scriptMs": 19.46,
+        "taskMs": 81.62,
+        "cls": 0.12
+      }
+    },
+    "06": {
+      "broken": {
+        "containerRootRenders": 2,
+        "rowCommits": 400,
+        "scriptMs": 13.42,
+        "taskMs": 138.22,
+        "cls": 0.13
+      },
+      "optimized": {
+        "containerRootRenders": 1,
+        "rowCommits": 201,
+        "scriptMs": 4.49,
+        "taskMs": 76,
+        "cls": 0.13
+      }
+    },
+    "07": {
+      "broken": {
+        "totalRenders": 11,
+        "sessionTimeoutRenders": 2,
+        "scriptMs": 8.06,
+        "taskMs": 78.84,
+        "cls": 0.02
+      },
+      "optimized": {
+        "totalRenders": 7,
+        "sessionTimeoutRenders": 1,
+        "scriptMs": 6.22,
+        "taskMs": 18.72,
+        "cls": 0.02
+      }
+    },
+    "08": {
+      "broken": {
+        "totalLoadMs": 1272,
+        "scriptMs": 21.84,
+        "taskMs": 148.32,
+        "cls": 0
+      },
+      "optimized": {
+        "totalLoadMs": 384,
+        "scriptMs": 22.37,
+        "taskMs": 113.21,
+        "cls": 0
+      }
+    }
+  }
+}

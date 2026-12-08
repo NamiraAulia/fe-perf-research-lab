@@ -34,3 +34,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# internal AI agent scaffolding & local skills
+/AGENTS.md
+/agents/CONTEXT_BUDGET.md
+/agents/TEAM_ORCHESTRATION.md
+/agents/roles/
+/agents/skills/
+/agents/templates/
